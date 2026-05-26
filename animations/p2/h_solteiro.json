@@ -1,0 +1,480 @@
+[
+    {
+        "frameName": "titleOla",
+        "type": "title",
+        "content": "Merci de rester à mes côtés !",
+        "style": {
+            "font-size": "2.5rem",
+            "max-width": "80vw"
+        },
+        "dataLayer": {
+            "event": "num-p2-play"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 0,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 4,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgDividaKarmica",
+        "type": "image",
+        "content": "../assets/imgs/img_analisexamanica.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 5,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 25,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "name": "imgCaminhoDividaKarica",
+        "type": "image",
+        "content": "../assets/imgs/img_submerso_energia.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "center",
+                "duration": 1,
+                "time": 26,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 39,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgVidasPassadasDizem",
+        "type": "image",
+        "content": "../assets/imgs/img_baldeFurado.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 40,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 85,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_tesouro_oculto.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 86,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 115,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_chave_xamanica.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 116,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 134,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_mahila.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 135,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 141,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_mahila_solteira.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 142,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 164,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_xamanica.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 165,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 187,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_xamanica_amor.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 188,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 209,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_depoimento1_solteira.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 210,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 231,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_depoimento2_solteira.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 232,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 252,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_transformacao_xamanica.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 253,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 260,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+
+    {
+        "frameName": "form3",
+        "type": "form",
+        "content": "[form3]",
+        "time": 264
+    }
+]

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="./favicon.png">
+    <title>Leitura Xamânica</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rosarivo:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/video.js/dist/video-js.css" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preload" href="https://scripts.converteai.net/0a246cdd-c6bd-48cb-b2bf-d2a8c03c2dd5/players/6914dd1ffcd65c26e0e0d6fa/v4/player.js" as="script">
+    <link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
+    <link rel="preload" href="https://cdn.converteai.net/0a246cdd-c6bd-48cb-b2bf-d2a8c03c2dd5/6914dce3bbe67e1b1d1f276d/main.m3u8" as="fetch">
+    <link rel="dns-prefetch" href="https://cdn.converteai.net">
+    <link rel="dns-prefetch" href="https://scripts.converteai.net">
+    <link rel="dns-prefetch" href="https://images.converteai.net">
+    <script src="https://unpkg.com/video.js/dist/video.min.js"></script>
+</head>
+<body>
+    <div id="app">
+        <div class="page-wrapper" id="page-wrapper">
+            <!-- Background Image -->
+            <div class="background-image-sign" id="bg-container">
+                <img alt="" src="./img/bg_xaman.png" id="bg-image">
+            </div>
+
+            <div class="container main-container">
+                <!-- Header -->
+                <div class="header-section" id="header-section">
+                    <h1 class="section-p-h1">TEST CHAMANIQUE GRATUIT</h1>
+                    <p class="section-p-h2">Cliquez ci-dessous sur VOTRE MOIS DE NAISSANCE et commencez votre TEST PERSONNALISÉ pour découvrir le raccourci pour avoir une année <span id="current-year">2026</span> abondante en Amour, Santé, Chance et Finances !</p>
+                </div>
+
+                <!-- Step 1: Month Selection -->
+                <div class="step-content" id="step-1">
+                    <p class="p2-ms1">CLIQUEZ SUR VOTRE MOIS DE NAISSANCE</p>
+                    <div class="birth-month-selector">
+                        <ul class="month-grid" id="month-grid"></ul>
+                    </div>
+                </div>
+
+                <!-- Step 2: Day Selection -->
+                <div class="step-content hidden" id="step-2">
+                    <p class="titulo-sesao">Indiquez le Jour de votre Naissance :</p>
+                    <div class="birth-day-selector">
+                        <ul class="day-grid" id="day-grid"></ul>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="goBack(1)">< Retour</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Decade Selection -->
+                <div class="step-content hidden" id="step-3">
+                    <p class="titulo-sesao">Dans quelle Décennie êtes-vous né(e) ?</p>
+                    <div class="decade-selector">
+                        <ul class="decade-grid" id="decade-grid"></ul>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="goBack(2)">< Retour</button>
+                    </div>
+                </div>
+
+                <!-- Step 4: Year Selection -->
+                <div class="step-content hidden" id="step-4">
+                    <p class="titulo-sesao">En quelle Année êtes-vous né(e) ?</p>
+                    <div class="year-selector">
+                        <ul class="year-grid" id="year-grid"></ul>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="goBack(3)">< Retour</button>
+                    </div>
+                </div>
+
+                <!-- Step 5: Civil Status -->
+                <div class="step-content hidden" id="step-5">
+                    <p class="titulo-sesao">Quel est votre État Civil ?</p>
+                    <div class="civil-status-selector">
+                        <div class="row justify-content-center" id="civil-grid"></div>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="goBack(4)">< Retour</button>
+                    </div>
+                </div>
+
+                <!-- Step 6: Challenge/Desafio -->
+                <div class="step-content hidden" id="step-6">
+                    <p class="titulo-sesao">Quel est le plus grand défi de votre vie en ce moment ?</p>
+                    <div class="desafio-selector">
+                        <div class="row justify-content-center" id="desafio-grid"></div>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="goBack(5)">< Retour</button>
+                    </div>
+                </div>
+
+                <!-- Step 7: Gender -->
+                <div class="step-content hidden" id="step-7">
+                    <h3 style="text-align:center;color:white;margin-bottom:20px;">Quel est votre sexe ?</h3>
+                    <div class="gender-selector">
+                        <button class="btn-send btn-sex" onclick="selectSex('masculino')">
+                            <img src="./img/masculine.png" style="height:80px;" alt="Masculin"><br>
+                            Masculin
+                        </button>
+                        <button class="btn-send btn-sex" onclick="selectSex('feminino')">
+                            <img src="./img/female.png" style="height:80px;" alt="Féminin"><br>
+                            Féminin
+                        </button>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="goBack(6)">< Voltar</button>
+                    </div>
+                </div>
+
+                <!-- Step 8: Name Input -->
+                <div class="step-content hidden" id="step-8">
+                    <h3 style="text-align:center;color:white;margin-bottom:20px;">Quel est votre Prénom ?</h3>
+                    <div class="name-input-container">
+                        <input type="text" id="firstName" placeholder="Saisissez votre prénom" class="form-control name-input">
+                        <p class="error-message hidden" id="error-message"></p>
+                        <button class="btn-continuer pulsating-button" onclick="handleSubmitName()">Cliquez Ici Pour Continuer !</button>
+                    </div>
+                    <div class="navigation-container">
+                        <button class="btn-voltar" onclick="goBack(7)">< Voltar</button>
+                    </div>
+                </div>
+
+                <!-- Loading Screen -->
+                <div class="step-content hidden" id="step-loading">
+                    <h3 style="text-align:center;color:white;">Chargement de votre lecture chamanique....</h3>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" id="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Result/VSL Section -->
+                <section class="animation-section hidden" id="step-result">
+                    <div class="animation-container">
+                        <!-- Warning Modal -->
+                        <div class="play-animation modal-warning hidden" id="modal-warning">
+                            <div class="content-warning">
+                                <h3><br><span style="color: rgb(255, 219, 96);" id="warning-name"></span>, sua leitura vai sair do ar em breve.</h3>
+                                <img alt="" src="./img/stop.png" style="max-width: 250px;">
+                                <p>Essa é a sua última chance de assistir até o final. <br> Clique no botão abaixo…</p>
+                            </div>
+                            <button class="btn-play" id="btn-commencer" onclick="startAudio()">COMMENCER</button>
+                        </div>
+
+                        <!-- Animation/Subtitle Display -->
+                        <div class="modal-animation">
+                            <div class="modal-audio-container" id="subtitle-display" style="color: white;"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Audio Player Bar -->
+                <div class="audio-modal hidden" id="audio-bar">
+                    <div class="audio-astrology-container">
+                        <audio class="video-js" id="my-player">
+                            <source id="audio-source" src="" type="audio/mp3">
+                            <track default kind="captions" label="Português" src="#" srclang="br" id="audio-track">
+                        </audio>
+                    </div>
+                    <div class="buttons-audio-container">
+                        <button class="button-video start-pause-audio" id="btn-play-pause" onclick="togglePlayPause()">
+                            <img class="fas fa-pause" src="./img/pause.png" id="play-pause-icon">
+                        </button>
+                    </div>
+                </div>
+
+                <!-- VSL Player (ConverteAI) -->
+                <div class="vsl-container hidden" id="vsl-container">
+                    <div id="vid_6914dd1ffcd65c26e0e0d6fa" style="position:relative;width:100%;padding:56.25% 0 0;">
+                        <img id="thumb_6914dd1ffcd65c26e0e0d6fa" src="https://images.converteai.net/0a246cdd-c6bd-48cb-b2bf-d2a8c03c2dd5/players/6914dd1ffcd65c26e0e0d6fa/thumbnail.jpg" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block;">
+                        <div id="ifr_6914dd1ffcd65c26e0e0d6fa" style="position:absolute;top:0;left:0;width:100%;height:100%;"></div>
+                    </div>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="cta-container hidden" id="cta-container">
+                    <a href="#" class="btn-cta pulsating-button" id="btn-cta">QUERO MINHA LEITURA COMPLETA</a>
+                </div>
+
+            </div><!-- /container -->
+
+            <!-- Background Audio Loop -->
+            <audio id="audio-loop" loop>
+                <source src="./media/audio_fundo.mp3">
+            </audio>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>

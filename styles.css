@@ -1,0 +1,773 @@
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Sora', sans-serif;
+    background-color: #000;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ===== PAGE WRAPPER ===== */
+.page-wrapper {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== BACKGROUND ===== */
+.background-image-sign {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-color: purple;
+}
+
+.background-image-sign img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.3);
+}
+
+/* ===== MAIN CONTAINER ===== */
+.main-container {
+    position: relative;
+    z-index: 1;
+    padding: 20px 15px;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+.header-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.section-p-h1 {
+    margin-bottom: 15px;
+    font-size: 2rem;
+    line-height: 1.2;
+    font-weight: 600 !important;
+    text-align: center;
+    font-family: 'Sora', sans-serif;
+    color: #fff;
+}
+
+.section-p-h2 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    text-transform: normal;
+    line-height: 1.1em;
+    text-align: center;
+    font-family: 'Sora', sans-serif;
+    color: #fff;
+}
+
+/* ===== STEP CONTENT ===== */
+.step-content {
+    width: 100%;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== MONTH GRID ===== */
+.p2-ms1 {
+    display: block;
+    width: auto;
+    margin-bottom: 30px;
+    font-size: 2.125rem;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+    line-height: 1;
+    border-radius: 14px;
+    padding: 10px;
+    font-family: 'Sora', sans-serif;
+    font-weight: 600;
+    background-color: #228b22;
+    text-align: center;
+    color: #fff;
+}
+
+.titulo-sesao {
+    display: block;
+    width: auto;
+    margin-bottom: 30px;
+    font-size: 2.125rem;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+    line-height: 1;
+    border-radius: 14px;
+    padding: 10px;
+    font-family: 'Sora', sans-serif;
+    font-weight: 600;
+    color: #fff;
+    background-color: #228b22;
+    text-align: center;
+}
+
+.birth-month-selector {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.month-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    list-style-type: none;
+    margin: -5px;
+}
+
+.month-grid-item {
+    flex-basis: calc(25% - 10px);
+    margin: 5px;
+}
+
+.month-button {
+    width: 100%;
+    padding: 12px 8px;
+    text-align: center;
+    background-color: #f8f8f8;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 1rem;
+    border-radius: 4px;
+    font-family: 'Sora', sans-serif;
+    font-weight: 600;
+    border: none;
+    border-bottom: 3px solid #228b22;
+}
+
+.month-button:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.05);
+}
+
+.month-button:active {
+    transform: scale(0.98);
+}
+
+.month-button.highlight {
+    background-color: gold;
+    color: #000;
+}
+
+/* ===== DAY GRID ===== */
+.birth-day-selector {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.day-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    list-style-type: none;
+    margin: -4px;
+}
+
+.day-grid-item {
+    flex-basis: calc(14.285% - 8px);
+    margin: 4px;
+}
+
+.day-button {
+    width: 100%;
+    padding: 10px 5px;
+    text-align: center;
+    background-color: #f8f8f8;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-family: 'Sora', sans-serif;
+    font-weight: 600;
+    border: none;
+    border-bottom: 3px solid #228b22;
+}
+
+.day-button:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.05);
+}
+
+.day-button:active {
+    transform: scale(0.98);
+}
+
+.day-button.highlight {
+    background-color: gold;
+    color: #000;
+}
+
+/* ===== DECADE GRID ===== */
+.decade-selector {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.decade-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    list-style-type: none;
+    margin: -5px;
+}
+
+.decade-grid-item {
+    flex-basis: calc(25% - 10px);
+    margin: 5px;
+}
+
+.decade-button {
+    width: 100%;
+    padding: 12px 8px;
+    text-align: center;
+    background-color: #f8f8f8;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 1rem;
+    border-radius: 4px;
+    font-family: 'Sora', sans-serif;
+    font-weight: 600;
+    border: none;
+    border-bottom: 3px solid #228b22;
+}
+
+.decade-button:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.05);
+}
+
+.decade-button:active {
+    transform: scale(0.98);
+}
+
+.decade-button.highlight {
+    background-color: gold;
+    color: #000;
+}
+
+/* ===== YEAR GRID ===== */
+.year-selector {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.year-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    list-style-type: none;
+    margin: -4px;
+}
+
+.year-grid-item {
+    flex-basis: calc(20% - 8px);
+    margin: 4px;
+}
+
+.year-button {
+    width: 100%;
+    padding: 10px 5px;
+    text-align: center;
+    background-color: #f8f8f8;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 1.1rem;
+    border-radius: 4px;
+    font-family: 'Sora', sans-serif;
+    font-weight: 600;
+    border: none;
+    border-bottom: 3px solid #228b22;
+}
+
+.year-button:hover {
+    background-color: #e0e0e0;
+    transform: scale(1.05);
+}
+
+.year-button:active {
+    transform: scale(0.98);
+}
+
+.year-button.highlight {
+    background-color: gold;
+    color: #000;
+}
+
+/* ===== CIVIL STATUS ===== */
+.civil-status-selector {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.botao-civil {
+    background: #228b2229;
+    border: 2px solid #228b22;
+    padding: 15px 10px;
+    border-radius: 15px;
+    width: 100%;
+    font-size: 1rem;
+    font-family: 'Sora', sans-serif;
+    min-height: 100px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.botao-civil img {
+    height: 45px;
+    margin-bottom: 8px;
+}
+
+.botao-civil:hover {
+    transform: scale(1.03);
+    background: #228b2255;
+}
+
+.botao-civil.highlight {
+    background-color: gold;
+    color: #000;
+}
+
+/* ===== DESAFIO ===== */
+.desafio-selector {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.botao-desafio {
+    background: #228b2229;
+    border: 2px solid #228b22;
+    padding: 15px 10px;
+    border-radius: 15px;
+    width: 100%;
+    font-size: 1rem;
+    font-family: 'Sora', sans-serif;
+    min-height: 130px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.botao-desafio img {
+    height: 45px;
+    margin-bottom: 8px;
+}
+
+.botao-desafio:hover {
+    transform: scale(1.03);
+    background: #228b2255;
+}
+
+.botao-desafio.highlight {
+    background-color: gold;
+    color: #000;
+}
+
+/* ===== GENDER ===== */
+.gender-selector {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-send {
+    background: #fff;
+    border: 2px solid #228b22;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'Sora', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    color: #333;
+    transition: transform 0.2s;
+    min-width: 140px;
+    text-align: center;
+}
+
+.btn-send:hover {
+    transform: scale(1.05);
+}
+
+.btn-sex {
+    max-height: 150px;
+}
+
+/* ===== NAME INPUT ===== */
+.name-input-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.name-input {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    border: 2px solid #228b22;
+    text-align: center;
+    font-family: 'Sora', sans-serif;
+}
+
+.error-message {
+    color: #ff4444;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.btn-continuer {
+    background: linear-gradient(180deg, #4CAF50 0%, #228b22 100%);
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Sora', sans-serif;
+    width: 100%;
+    max-width: 400px;
+    transition: transform 0.2s;
+}
+
+.btn-continuer:hover {
+    transform: scale(1.03);
+}
+
+/* ===== NAVIGATION ===== */
+.navigation-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.btn-voltar {
+    background: rgba(255, 182, 193, 0.6);
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    color: #fff;
+    font-family: 'Sora', sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.btn-voltar:hover {
+    opacity: 0.8;
+}
+
+/* ===== LOADING ===== */
+.progress-bar-container {
+    width: 80%;
+    max-width: 400px;
+    height: 20px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 20px auto;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #4CAF50, #8BC34A);
+    border-radius: 10px;
+    transition: width 0.3s ease;
+    animation: progressAnim 4s ease-in-out forwards;
+}
+
+@keyframes progressAnim {
+    0% { width: 0%; }
+    30% { width: 45%; }
+    60% { width: 70%; }
+    80% { width: 85%; }
+    100% { width: 100%; }
+}
+
+/* ===== RESULT/ANIMATION SECTION ===== */
+.animation-section {
+    width: 100%;
+}
+
+.animation-container {
+    width: 100%;
+}
+
+.modal-warning {
+    text-align: center;
+    padding: 20px;
+}
+
+.content-warning {
+    margin-bottom: 20px;
+}
+
+.content-warning h3 {
+    color: #fff;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.content-warning p {
+    color: #fff;
+    font-size: 1rem;
+}
+
+.btn-play {
+    background: rgb(25, 161, 11) !important;
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Sora', sans-serif;
+    animation: pulsate 1.5s ease-in-out infinite;
+}
+
+.modal-animation {
+    width: 100%;
+}
+
+.modal-audio-container {
+    min-height: 60px;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    font-family: 'Sora', sans-serif;
+    color: #fff;
+}
+
+/* ===== AUDIO BAR ===== */
+.audio-modal {
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.audio-astrology-container {
+    display: none;
+}
+
+.buttons-audio-container {
+    display: flex;
+    gap: 10px;
+}
+
+.button-video {
+    background: rgba(255,255,255,0.2);
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.button-video:hover {
+    background: rgba(255,255,255,0.4);
+}
+
+.button-video img {
+    width: 24px;
+    height: 24px;
+}
+
+/* ===== VSL CONTAINER ===== */
+.vsl-container {
+    width: 100%;
+    max-width: 700px;
+    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* ===== CTA ===== */
+.cta-container {
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.btn-cta {
+    display: inline-block;
+    background: linear-gradient(180deg, #4CAF50 0%, #228b22 100%);
+    color: #fff;
+    text-decoration: none;
+    padding: 18px 40px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    border-radius: 8px;
+    font-family: 'Sora', sans-serif;
+    animation: pulsate 1.5s ease-in-out infinite;
+    transition: transform 0.2s;
+}
+
+.btn-cta:hover {
+    transform: scale(1.05);
+    color: #fff;
+    text-decoration: none;
+}
+
+/* ===== PULSATING ANIMATION ===== */
+@keyframes pulsate {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(25, 161, 11, 0.7); }
+    50% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(25, 161, 11, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(25, 161, 11, 0); }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .section-p-h1 {
+        margin-top: 10px;
+        display: block;
+        font-size: 1.4rem;
+        font-weight: 600;
+        margin-bottom: 10px;
+        letter-spacing: 0;
+        line-height: 1.2;
+    }
+
+    .section-p-h2 {
+        font-size: 1.01rem;
+        margin-bottom: 15px;
+        letter-spacing: 0;
+        line-height: 1.2;
+    }
+
+    .p2-ms1 {
+        display: block;
+        font-size: 1.125rem;
+        letter-spacing: -1px;
+        line-height: 1.2;
+        width: 100%;
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+
+    .titulo-sesao {
+        display: block;
+        font-size: 1.125rem;
+        letter-spacing: -1px;
+        line-height: 1.2;
+        width: 100%;
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+
+    .month-grid-item {
+        flex-basis: calc(33.333% - 10px);
+    }
+
+    .day-grid-item {
+        flex-basis: calc(20% - 8px);
+    }
+
+    .decade-grid-item {
+        flex-basis: calc(33.333% - 10px);
+    }
+
+    .year-grid-item {
+        flex-basis: calc(25% - 8px);
+    }
+
+    .btn-sex {
+        max-height: 90px;
+    }
+
+    .botao-civil img,
+    .botao-desafio img {
+        height: 40px;
+    }
+
+    .botao-civil,
+    .botao-desafio {
+        font-size: 0.75rem;
+        min-height: auto;
+        padding: 15px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .day-grid-item {
+        flex-basis: calc(25% - 8px);
+    }
+
+    .decade-grid-item {
+        flex-basis: calc(50% - 10px);
+    }
+
+    .year-grid-item {
+        flex-basis: calc(33.333% - 8px);
+    }
+
+    .month-grid-item {
+        flex-basis: calc(33.333% - 10px);
+    }
+}

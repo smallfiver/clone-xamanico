@@ -1,0 +1,175 @@
+{
+  "name": "Clone Xamânico - Quiz Funnel",
+  "version": "1.0.0",
+  "description": "Clone funcional do funil de quiz xamânico / leitura espiritual",
+  "source": "quizchamanique.misteriosdaalma.com",
+  "original_url": "https://testexamanico.misteriosdaalma.com/v2",
+  "technology": {
+    "original": "Vue 2 + Webpack + Cloudflare",
+    "clone": "HTML + CSS + JS Vanilla (SPA)"
+  },
+  "funnel_map": {
+    "steps": [
+      {
+        "id": 1,
+        "name": "month_selection",
+        "title": "Mês de Nascimento",
+        "french_title": "Mois de Naissance",
+        "type": "grid_selection",
+        "options_count": 12
+      },
+      {
+        "id": 2,
+        "name": "day_selection",
+        "title": "Dia de Nascimento",
+        "french_title": "Jour de Naissance",
+        "type": "grid_selection",
+        "options_count": "dynamic (28-31)"
+      },
+      {
+        "id": 3,
+        "name": "decade_selection",
+        "title": "Década de Nascimento",
+        "french_title": "Décennie de Naissance",
+        "type": "grid_selection",
+        "options_count": 8
+      },
+      {
+        "id": 4,
+        "name": "year_selection",
+        "title": "Ano de Nascimento",
+        "french_title": "Année de Naissance",
+        "type": "grid_selection",
+        "options_count": 10
+      },
+      {
+        "id": 5,
+        "name": "civil_status",
+        "title": "Estado Civil",
+        "french_title": "État Civil",
+        "type": "icon_selection",
+        "options": ["casado", "namorando", "noivo", "solteiro", "separado", "viuvo"]
+      },
+      {
+        "id": 6,
+        "name": "challenge",
+        "title": "Desafio Principal",
+        "french_title": "Plus Grand Défi",
+        "type": "icon_selection",
+        "options": ["amor", "financas", "saude", "felicidade"]
+      },
+      {
+        "id": 7,
+        "name": "gender",
+        "title": "Gênero",
+        "french_title": "Sexe",
+        "type": "binary_selection",
+        "options": ["masculino", "feminino"]
+      },
+      {
+        "id": 8,
+        "name": "first_name",
+        "title": "Nome",
+        "french_title": "Prénom",
+        "type": "text_input",
+        "validation": ["no_numbers", "single_word"]
+      }
+    ],
+    "loading": {
+      "duration_ms": 4500,
+      "animation": "progress_bar"
+    },
+    "result": {
+      "phases": [
+        {
+          "id": "p1",
+          "name": "Leitura Numerológica",
+          "audio_pattern": "./audio/p1/{numeroDestino}.mp3",
+          "subtitle_pattern": "./legends/p1/{numeroDestino}.vtt",
+          "animation_pattern": "./animations/p1/{numeroDestino}.json",
+          "variations": 9
+        },
+        {
+          "id": "p2",
+          "name": "Leitura Condicional",
+          "audio_pattern": "./audio/p2/{condition}.mp3",
+          "subtitle_pattern": "./legends/p2/{condition}.vtt",
+          "animation_pattern": "./animations/p2/{condition}.json",
+          "conditions": {
+            "felicidade": "desafio == felicidade",
+            "saude": "desafio == saude",
+            "dinheiro": "desafio == financas",
+            "h_casado": "desafio == amor AND gender == masculino AND civil IN [casado, namorando, noivo]",
+            "m_casada": "desafio == amor AND gender == feminino AND civil IN [casado, namorando, noivo]",
+            "h_solteiro": "desafio == amor AND gender == masculino AND civil IN [solteiro, separado, viuvo]",
+            "m_solteira": "desafio == amor AND gender == feminino AND civil IN [solteiro, separado, viuvo]"
+          }
+        }
+      ],
+      "vsl": {
+        "platform": "ConverteAI (VTurb)",
+        "player_id": "6914dd1ffcd65c26e0e0d6fa",
+        "account_id": "0a246cdd-c6bd-48cb-b2bf-d2a8c03c2dd5",
+        "video_id": "6914dce3bbe67e1b1d1f276d",
+        "m3u8_url": "https://cdn.converteai.net/0a246cdd-c6bd-48cb-b2bf-d2a8c03c2dd5/6914dce3bbe67e1b1d1f276d/main.m3u8",
+        "player_script": "https://scripts.converteai.net/0a246cdd-c6bd-48cb-b2bf-d2a8c03c2dd5/players/6914dd1ffcd65c26e0e0d6fa/v4/player.js",
+        "thumbnail": "https://images.converteai.net/0a246cdd-c6bd-48cb-b2bf-d2a8c03c2dd5/players/6914dd1ffcd65c26e0e0d6fa/thumbnail.jpg"
+      },
+      "background_audio": "./media/audio_fundo.mp3",
+      "cta_delay_ms": 30000
+    }
+  },
+  "assets": {
+    "images": [
+      "./img/bg_xaman.png",
+      "./img/masculine.png",
+      "./img/female.png",
+      "./img/pause.png",
+      "./img/play.png",
+      "./img/stop.png",
+      "./img/icons/amor.png",
+      "./img/icons/casado.png",
+      "./img/icons/divorciado.png",
+      "./img/icons/felicidade.png",
+      "./img/icons/financas.png",
+      "./img/icons/namorando.png",
+      "./img/icons/noivo.png",
+      "./img/icons/saude.png",
+      "./img/icons/solteiro.png",
+      "./img/icons/viuvo.png"
+    ],
+    "audio_p1": [
+      "./audio/p1/1.mp3",
+      "./audio/p1/2.mp3",
+      "./audio/p1/3.mp3",
+      "./audio/p1/4.mp3",
+      "./audio/p1/5.mp3",
+      "./audio/p1/6.mp3",
+      "./audio/p1/7.mp3",
+      "./audio/p1/8.mp3",
+      "./audio/p1/9.mp3"
+    ],
+    "audio_p2": [
+      "./audio/p2/dinheiro.mp3",
+      "./audio/p2/felicidade.mp3",
+      "./audio/p2/h_casado.mp3",
+      "./audio/p2/h_solteiro.mp3",
+      "./audio/p2/m_casada.mp3",
+      "./audio/p2/m_solteira.mp3",
+      "./audio/p2/saude.mp3"
+    ],
+    "background_audio": "./media/audio_fundo.mp3",
+    "fonts": [
+      "Sora (Google Fonts)",
+      "Domine (Google Fonts)",
+      "PT Sans (Google Fonts)",
+      "Rosarivo (Google Fonts)"
+    ]
+  },
+  "removed_trackers": [
+    "Facebook Pixel (fbq)",
+    "Google Tag Manager (GTM)",
+    "Google Analytics (G-11R9QPX4PW)",
+    "GetResponse integration"
+  ]
+}

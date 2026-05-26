@@ -1,0 +1,515 @@
+[
+    {
+        "frameName": "titleOla",
+        "type": "title",
+        "content": "Merci de rester à mes côtés !",
+        "style": {
+            "font-size": "2.5rem",
+            "max-width": "80vw"
+        },
+        "dataLayer": {
+            "event": "num-p2-play"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 0,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 4,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgDividaKarmica",
+        "type": "image",
+        "content": "../assets/imgs/img_analisexamanica.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 5,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 25,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "name": "imgCaminhoDividaKarica",
+        "type": "image",
+        "content": "../assets/imgs/img_submerso_energia.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "center",
+                "duration": 1,
+                "time": 26,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1,
+                    "delay": ""
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 38,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgDivida",
+        "type": "image",
+        "content": "../assets/imgs/img_fardo.png",
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 39,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 71,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgVidasPassadasDizem",
+        "type": "image",
+        "content": "../assets/imgs/img_baldeFurado.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 72,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 84,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_tesouro_oculto.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 85,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 104,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_chave_xamanica.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 105,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 125,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_mahila.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 126,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 133,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_mahila_saude.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 134,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 159,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_xamanica.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 160,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 182,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_xamanica_saude.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 183,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 198,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_depoimento1_saude.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 199,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 222,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_depoimento2_saude.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 223,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 246,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+    {
+        "frameName": "imgOportunidadeUnica",
+        "type": "image",
+        "content": "../assets/imgs/img_transformacao_xamanica.png",
+        "moving": true,
+        "style": {
+            "width": "360px",
+            "max-width": "80vw"
+        },
+        "efects": [
+            {
+                "type_animation": "fromTo",
+                "position_from": "center",
+                "position_to": "",
+                "duration": 1,
+                "time": 247,
+                "from_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                },
+                "to_animation": {
+                    "opacity": 1,
+                    "scale": 1
+                }
+            },
+            {
+                "type_animation": "to",
+                "duration": 1,
+                "time": 255,
+                "to_animation": {
+                    "opacity": 0,
+                    "scale": 1
+                }
+            }
+        ]
+    },
+
+    {
+        "frameName": "form3",
+        "type": "form",
+        "content": "[form3]",
+        "time": 258
+    }
+]
